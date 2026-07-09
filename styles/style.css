@@ -1,0 +1,158 @@
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("../fonts/OpenSans-Regular.woff2") format("woff2"),
+    url("../fonts/OpenSans-Regular.woff") format("woff");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("../fonts/OpenSans-Semibold.woff2") format("woff2"),
+    url("../fonts/OpenSans-Semibold.woff") format("woff");
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("../fonts/OpenSans-Bold.woff2") format("woff2"),
+    url("../fonts/OpenSans-Bold.woff") format("woff");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Archivo Black";
+  src:
+    url("../fonts/ArchivoBlack-Regular.woff2") format("woff2"),
+    url("../fonts/ArchivoBlack-Regular.woff") format("woff");
+  font-weight: 400;
+}
+
+body {
+  max-width: 1440px;
+  background-color: #111111;
+  color: #ffffff;
+  margin: auto;
+  font-family: "Open Sans", "Arial", sans-serif;
+  font-size: 18px;
+  line-height: 1.39;
+}
+
+/****HEADER STYLES*****/
+
+.header {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  padding: 40px 120px 0 120px;
+}
+
+.header__image {
+  width: 389px;
+  height: 500px;
+  margin-bottom: 30px;
+}
+
+.header__content {
+  max-width: 793px;
+}
+
+.header__title {
+  font-family: "Archivo Black", "Arial", sans-serif;
+  font-size: 72px;
+  font-weight: 400;
+  width: 80%;
+  line-height: 1.08;
+  margin: 49px 0 15px 0;
+}
+
+.header__subtitle {
+  margin: 0 0 30px 0;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.header__description {
+  margin: 0 0 30px 0;
+}
+
+.header__nav {
+}
+
+.header__nav-list {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.header__nav-item {
+}
+
+.header__nav-link {
+  text-decoration: none;
+  color: #ffffff;
+  margin-right: 30px;
+  background-image: linear-gradient(to right, #4c1a97, #6d6dff);
+  background-position: 0 100%;
+  background-size: 100% 5px;
+  background-repeat: no-repeat;
+  padding-bottom: 10px;
+}
+
+/****MAIN STYLES*****/
+
+/****FOOTER STYLES*****/
+
+/****MEDIA QUERIES*****/
+@media screen and (max-width: 1023px) {
+  .header {
+    padding: 40px 40px 0 40px;
+  }
+
+  .header__content {
+    max-width: 452px;
+  }
+
+  .header__image {
+    width: 216px;
+    height: 280px;
+  }
+  .header__title {
+    font-size: 58px;
+    width: 100%;
+    margin: 0 0 15px 0;
+  }
+  .header__subtitle {
+    width: 60%;
+  }
+  .header__subtitle-divider {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  body {
+    font-size: 16px;
+  }
+  .header {
+    flex-direction: column;
+    padding: 20px 20px 0 20px;
+  }
+  .header__image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+  .header__title {
+    font-size: 36px;
+    width: 100%;
+    margin: 0 0 15px 0;
+  }
+
+  .header__subtitle {
+    width: 100%;
+  }
+  .header__nav-list {
+    flex-direction: column;
+    row-gap: 35px;
+  }
+}
