@@ -1,1 +1,4 @@
-# Portafolio
+- Nombre del proyecto: Atah's Portafolio
+- Descripción del proyecto: Atah's portfolio es la página web de presentación de los proyectos de Diego Chiluisa diseñada con HTML y CSS, y actualizada con control de versiones git y posteada a github.
+- Planes de mejora del proyecto: Se iran colocando los proyectos con forme se vayan realizando.
+- el proyecto es visible en https://diechilui86.github.io/web_project_portfolio_es/
